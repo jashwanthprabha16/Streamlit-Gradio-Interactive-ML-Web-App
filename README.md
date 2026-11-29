@@ -1,4 +1,4 @@
-# Project 05 — Simple Titanic Survival Streamlit App
+Simple Titanic Survival Streamlit App
 
 A simple, beginner-friendly Streamlit web app that loads a trained Titanic Decision Tree model (`model.joblib`) and predicts survival probability in real time.
 
